@@ -1,3 +1,4 @@
+<!--Junior Ntsika Tshuma u25571258-->
 <template>
   <nav class="navbar">
     <NuxtLink to="/" class="brand"> My Blog</NuxtLink>
