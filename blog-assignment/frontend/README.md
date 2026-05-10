@@ -1,75 +1,50 @@
-# Nuxt Minimal Starter
+# Blog Assignment - IMY210
 
-Look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
+A blog website built with NuxtJS and Strapi.
 
-## Setup
+## Setup Instructions
 
-Make sure to install dependencies:
+### softwares
+- Node.js v20+
+- Docker Desktop
+- npm
 
+### Running with Docker
+
+**Backend (Strapi):**
 ```bash
-# npm
+cd backend
+docker build -t blog-backend .
+docker run -p 1337:1337 blog-backend
+```
+
+**Frontend (NuxtJS):**
+```bash
+cd blog-assignment/frontend
+docker build -t blog-frontend .
+docker run -p 3000:3000 blog-frontend
+```
+
+### Running without Docker
+
+**Backend:**
+```bash
+cd backend
 npm install
-
-# pnpm
-pnpm install
-
-# yarn
-yarn install
-
-# bun
-bun install
+npm run develop
 ```
 
-## Development Server
-
-Start the development server on `http://localhost:3000`:
-
+**Frontend:**
 ```bash
-# npm
+cd blog-assignment/frontend
+npm install
 npm run dev
-
-# pnpm
-pnpm dev
-
-# yarn
-yarn dev
-
-# bun
-bun run dev
 ```
 
-## Production
+## Pages
+- **/** — Homepage with all blog posts and category filter
+- **/search** — Search posts by title or author
+- **/posts/:id** — Single blog post page
 
-Build the application for production:
-
-```bash
-# npm
-npm run build
-
-# pnpm
-pnpm build
-
-# yarn
-yarn build
-
-# bun
-bun run build
-```
-
-Locally preview production build:
-
-```bash
-# npm
-npm run preview
-
-# pnpm
-pnpm preview
-
-# yarn
-yarn preview
-
-# bun
-bun run preview
-```
-
-Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
+## GitHub
+https://github.com/JayJAY-stack777/asssignment_3
